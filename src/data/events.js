@@ -1,0 +1,348 @@
+export const categories = [
+  { id: 'sports', label: 'Sports', icon: 'basketball', color: '#F0635A' },
+  { id: 'music', label: 'Music', icon: 'musical-notes', color: '#F59762' },
+  { id: 'food', label: 'Food', icon: 'restaurant', color: '#29D697' },
+  { id: 'art', label: 'Art', icon: 'color-palette', color: '#46CDFB' },
+];
+
+export const allEvents = [
+  {
+    id: '1',
+    title: 'International Band Music Concert',
+    day: '10',
+    month: 'JUN',
+    dateLabel: '14 December, 2021',
+    timeLabel: 'Tuesday, 4:00PM - 9:00PM',
+    dateShort: '1ST MAY • SAT • 2:00 PM',
+    location: '36 Guild Street London, UK',
+    venue: 'Gala Convention Center',
+    going: 20,
+    price: 120,
+    category: 'music',
+    status: 'upcoming',
+    lat: 40.758,
+    lng: -73.9855,
+    mapLabel: 'Music concert',
+    about:
+      'Enjoy your favorite dish and a lovely your friends and family and have a great time. Food from local food trucks will be available for purchase.',
+    organizer: {
+      id: 'o1',
+      name: 'Ashfak Sayem',
+      role: 'Organizer',
+      avatar: 'https://i.pravatar.cc/150?img=12',
+    },
+    image:
+      'https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800&q=80',
+    avatars: [
+      'https://i.pravatar.cc/100?img=1',
+      'https://i.pravatar.cc/100?img=5',
+      'https://i.pravatar.cc/100?img=8',
+    ],
+  },
+  {
+    id: '2',
+    title: "Jo Malone London's Mother's Day Presents",
+    day: '10',
+    month: 'JUN',
+    dateLabel: '10 June, 2021',
+    timeLabel: 'Thursday, 2:00PM - 6:00PM',
+    dateShort: '10TH JUN • THU • 2:00 PM',
+    location: 'Radius Gallery • Santa Cruz, CA',
+    venue: 'Radius Gallery',
+    going: 20,
+    price: 45,
+    category: 'art',
+    status: 'upcoming',
+    lat: 40.761,
+    lng: -73.977,
+    mapLabel: 'Art show',
+    about:
+      'Discover exclusive Mother’s Day gift collections and enjoy a curated shopping experience with live music and refreshments.',
+    organizer: {
+      id: 'o2',
+      name: 'Jo Malone',
+      role: 'Organizer',
+      avatar: 'https://i.pravatar.cc/150?img=20',
+    },
+    image:
+      'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&q=80',
+    avatars: [
+      'https://i.pravatar.cc/100?img=12',
+      'https://i.pravatar.cc/100?img=15',
+      'https://i.pravatar.cc/100?img=20',
+    ],
+  },
+  {
+    id: '3',
+    title: 'A Virtual Evening of Smooth Jazz',
+    day: '15',
+    month: 'JUN',
+    dateLabel: '15 June, 2021',
+    timeLabel: 'Saturday, 8:00PM - 11:00PM',
+    dateShort: '15TH JUN • SAT • 8:00 PM',
+    location: 'Lot 13 • Oakland, CA',
+    venue: 'Lot 13',
+    going: 12,
+    price: 30,
+    category: 'music',
+    status: 'upcoming',
+    lat: 40.75,
+    lng: -73.99,
+    mapLabel: 'Jazz night',
+    about:
+      'An intimate virtual evening featuring smooth jazz performances from award-winning artists around the world.',
+    organizer: {
+      id: 'o3',
+      name: 'Jazz Society',
+      role: 'Organizer',
+      avatar: 'https://i.pravatar.cc/150?img=32',
+    },
+    image:
+      'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80',
+    avatars: [
+      'https://i.pravatar.cc/100?img=25',
+      'https://i.pravatar.cc/100?img=32',
+      'https://i.pravatar.cc/100?img=40',
+    ],
+  },
+  {
+    id: '4',
+    title: "Women's Leadership Conference 2021",
+    day: '01',
+    month: 'MAY',
+    dateLabel: '1 May, 2021',
+    timeLabel: 'Saturday, 2:00PM - 5:00PM',
+    dateShort: '1ST MAY • SAT • 2:00 PM',
+    location: 'Radius Gallery • Santa Cruz, CA',
+    venue: 'Radius Gallery',
+    going: 35,
+    price: 80,
+    category: 'art',
+    status: 'upcoming',
+    lat: 40.748,
+    lng: -73.968,
+    mapLabel: 'Conference',
+    about:
+      'Join inspiring women leaders for keynotes, workshops, and networking sessions focused on growth and leadership.',
+    organizer: {
+      id: 'o4',
+      name: 'LeadHER',
+      role: 'Organizer',
+      avatar: 'https://i.pravatar.cc/150?img=45',
+    },
+    image:
+      'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80',
+    avatars: [
+      'https://i.pravatar.cc/100?img=44',
+      'https://i.pravatar.cc/100?img=45',
+      'https://i.pravatar.cc/100?img=47',
+    ],
+  },
+  {
+    id: '5',
+    title: 'International Kids Safe Parents Night Out',
+    day: '01',
+    month: 'MAY',
+    dateLabel: '1 May, 2021',
+    timeLabel: 'Saturday, 2:00PM - 6:00PM',
+    dateShort: '1ST MAY • SAT • 2:00 PM',
+    location: 'Lot 13 • Oakland, CA',
+    venue: 'Lot 13',
+    going: 18,
+    price: 25,
+    category: 'sports',
+    status: 'upcoming',
+    lat: 40.742,
+    lng: -73.988,
+    mapLabel: 'Football match',
+    about:
+      'A safe and fun night out for parents while kids enjoy supervised activities, games, and snacks.',
+    organizer: {
+      id: 'o5',
+      name: 'Kids Safe Org',
+      role: 'Organizer',
+      avatar: 'https://i.pravatar.cc/150?img=60',
+    },
+    image:
+      'https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=600&q=80',
+    avatars: [
+      'https://i.pravatar.cc/100?img=51',
+      'https://i.pravatar.cc/100?img=52',
+      'https://i.pravatar.cc/100?img=53',
+    ],
+  },
+  {
+    id: '6',
+    title: 'International Gala Music Festival',
+    day: '01',
+    month: 'MAY',
+    dateLabel: '1 May, 2021',
+    timeLabel: 'Saturday, 2:00PM - 10:00PM',
+    dateShort: '1ST MAY • SAT • 2:00 PM',
+    location: '36 Guild Street London, UK',
+    venue: 'Guild Hall',
+    going: 50,
+    price: 95,
+    category: 'music',
+    status: 'upcoming',
+    lat: 40.755,
+    lng: -73.98,
+    mapLabel: 'Music festival',
+    about:
+      'A spectacular gala music festival featuring international artists across multiple stages.',
+    organizer: {
+      id: 'o6',
+      name: 'Gala Events',
+      role: 'Organizer',
+      avatar: 'https://i.pravatar.cc/150?img=33',
+    },
+    image:
+      'https://images.unsplash.com/photo-1459749411175-04741729e37b?w=600&q=80',
+    avatars: [
+      'https://i.pravatar.cc/100?img=30',
+      'https://i.pravatar.cc/100?img=31',
+      'https://i.pravatar.cc/100?img=33',
+    ],
+  },
+  {
+    id: '7',
+    title: 'Street Food Carnival NYC',
+    day: '20',
+    month: 'APR',
+    dateLabel: '20 April, 2021',
+    timeLabel: 'Sunday, 11:00AM - 8:00PM',
+    dateShort: '20TH APR • SUN • 11:00 AM',
+    location: 'Central Park, New York',
+    venue: 'Central Park Lawn',
+    going: 120,
+    price: 15,
+    category: 'food',
+    status: 'past',
+    lat: 40.782,
+    lng: -73.965,
+    mapLabel: 'Food festival',
+    about:
+      'Taste dishes from the best food trucks and local chefs in an open-air carnival setting.',
+    organizer: {
+      id: 'o7',
+      name: 'NYC Foodies',
+      role: 'Organizer',
+      avatar: 'https://i.pravatar.cc/150?img=28',
+    },
+    image:
+      'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&q=80',
+    avatars: [
+      'https://i.pravatar.cc/100?img=21',
+      'https://i.pravatar.cc/100?img=22',
+      'https://i.pravatar.cc/100?img=23',
+    ],
+  },
+  {
+    id: '8',
+    title: 'City Marathon Challenge',
+    day: '12',
+    month: 'MAR',
+    dateLabel: '12 March, 2021',
+    timeLabel: 'Sunday, 6:00AM - 1:00PM',
+    dateShort: '12TH MAR • SUN • 6:00 AM',
+    location: 'Brooklyn Bridge, NY',
+    venue: 'Brooklyn Bridge Start',
+    going: 200,
+    price: 55,
+    category: 'sports',
+    status: 'past',
+    lat: 40.706,
+    lng: -73.997,
+    mapLabel: 'Marathon',
+    about:
+      'Run through iconic city landmarks in this annual marathon challenge for all skill levels.',
+    organizer: {
+      id: 'o8',
+      name: 'RunNYC',
+      role: 'Organizer',
+      avatar: 'https://i.pravatar.cc/150?img=11',
+    },
+    image:
+      'https://images.unsplash.com/photo-1452626038306-9aae5e071dd3?w=800&q=80',
+    avatars: [
+      'https://i.pravatar.cc/100?img=11',
+      'https://i.pravatar.cc/100?img=13',
+      'https://i.pravatar.cc/100?img=14',
+    ],
+  },
+];
+
+export const upcomingEvents = allEvents.filter((e) => e.status === 'upcoming');
+export const nearbyEvents = upcomingEvents.slice(3, 6).map((e) => ({
+  ...e,
+  date: e.dateShort,
+}));
+
+export const friends = [
+  { id: 'f1', name: 'Alex Lee', phone: '+1 202 555 0147', avatar: 'https://i.pravatar.cc/100?img=1' },
+  { id: 'f2', name: 'Sara Kim', phone: '+1 202 555 0198', avatar: 'https://i.pravatar.cc/100?img=5' },
+  { id: 'f3', name: 'Mike Chen', phone: '+1 202 555 0112', avatar: 'https://i.pravatar.cc/100?img=8' },
+  { id: 'f4', name: 'Emma Watson', phone: '+1 202 555 0176', avatar: 'https://i.pravatar.cc/100?img=9' },
+  { id: 'f5', name: 'David Park', phone: '+1 202 555 0133', avatar: 'https://i.pravatar.cc/100?img=12' },
+  { id: 'f6', name: 'Lily Tran', phone: '+1 202 555 0188', avatar: 'https://i.pravatar.cc/100?img=16' },
+];
+
+export const initialNotifications = [
+  {
+    id: 'n1',
+    type: 'friend',
+    title: 'David Silbia',
+    message: 'Invite Jo Malone London’s Mother’s Day Presents',
+    time: 'Just now',
+    avatar: 'https://i.pravatar.cc/100?img=12',
+    unread: true,
+  },
+  {
+    id: 'n2',
+    type: 'friend_request',
+    title: 'Adnan Safi',
+    message: 'Started following you',
+    time: '5 min ago',
+    avatar: 'https://i.pravatar.cc/100?img=15',
+    unread: true,
+  },
+  {
+    id: 'n3',
+    type: 'info',
+    title: 'EventHub',
+    message: 'Your ticket for Jazz Night is confirmed',
+    time: '1 hour ago',
+    avatar: null,
+    unread: false,
+  },
+  {
+    id: 'n4',
+    type: 'friend_request',
+    title: 'Ronald Richards',
+    message: 'Started following you',
+    time: '2 hours ago',
+    avatar: 'https://i.pravatar.cc/100?img=33',
+    unread: false,
+  },
+];
+
+export const onboardingSlides = [
+  {
+    id: 1,
+    title: 'Explore Upcoming and Nearby Events',
+    description:
+      'In publishing and graphic design, Lorem is a placeholder text commonly',
+  },
+  {
+    id: 2,
+    title: 'Web Have Modern Events Calendar Feature',
+    description:
+      'In publishing and graphic design, Lorem is a placeholder text commonly',
+  },
+  {
+    id: 3,
+    title: 'To Look Up More Events or Activities Nearby By Map',
+    description:
+      'In publishing and graphic design, Lorem is a placeholder text commonly',
+  },
+];
